@@ -1,0 +1,338 @@
+// Chapter 21 to 25
+
+// Question No. 1
+
+//     var firstName = prompt("Enter your first Name")
+//     var lastName = prompt("Enter your LastName")
+
+//    var fullName =  firstName + lastName 
+//    console.log("wellcome " , fullName)
+
+// Question No. 2
+
+// var Mobile = prompt("Enter your Mobile Name")
+// console.log(Mobile.length)
+
+// Question No. 3
+
+// var Country = "Pakistani"
+// console.log(Country.indexOf("n"))
+
+// Question No. 4
+// var greet = "Hello World";
+// console.log(greet.lastIndexOf("l"))
+
+// Question No. 5
+
+// var country = "Pakistani";
+// console.log("Character at index 3:", country.charAt(3))
+
+// Question No. 6
+
+//     var firstName = prompt("Enter your first Name")
+//     var lastName = prompt("Enter your LastName")
+
+//    var fullName =  firstName.concat(lastName)  
+//    console.log("wellcome " , fullName)
+
+// Question No. 7
+
+// var city = "Hyderabad";
+// console.log(city.replace("Hyder", "Islam"))
+
+// Question No. 8
+
+// var para = "Ali and Hammad are good friends and they are playing football."
+
+// console.log(para.replaceAll("and", "&"))
+
+// Question No. 09
+
+// var str = "472";
+// var num = Number(str)
+// console.log(typeof num)
+
+// Question No. 10
+
+// var userInp= prompt("Enter a word");
+// console.log(userInp.toLowerCase())
+
+
+// Question No. 11
+// var userInput = prompt("Enter a word")
+// console.log(userInput.charAt(0).toUpperCase()+ userInput.slice(1))
+
+// Question No. 12
+
+// var num = "23.33";
+// console.log(num.replace("." , ""))
+// Question No. 13
+// var userInput = prompt("Enter your name without Special Char")
+// var specialChar= "@.!,"
+// if(userInput === specialChar){
+//     console.log("enter a valid")
+// }else{
+//     console.log("successful")
+// }
+
+// Question No. 14
+
+// var arry=["cake", "cookie","pie","choco"]
+
+// var userInput=prompt("what do you want");
+//     var found = false;
+// for(let i = 0; i < arry.length; i++){
+//     if(arry[i] === userInput.toLowerCase()){
+//         console.log("yes available at index Num ", arry.indexOf(userInput), "in our bakery" )
+//         found = true;
+//         break;
+//     }
+// }
+// if(found == false){
+//     console.log("not available")
+// }
+
+
+// Question No. 15
+
+
+
+// Question No. 16
+
+//     var university= "University of Karachi"
+// var arry = university.split()
+// for(let i = 0; i < university.length; i++){
+//     console.log(university[i])
+// }
+
+
+// Question No. 17
+
+// var userInput= prompt("enter city name");
+
+// console.log(userInput.charAt(userInput.length - 1))
+
+// Chapter 26 to 30
+
+// Question No. 1
+
+// var userInput = +prompt("Enter a number")
+
+// Part a
+// console.log("number", userInput)
+
+// partb
+// var round = Math.round(userInput)
+// console.log(round)
+
+// part c
+
+// var floor = Math.floor(userInput)
+// console.log(floor)
+
+// part d
+
+// var ceil = Math.ceil(userInput)
+// console.log(ceil)
+
+
+// Question no. 2
+
+// var userInput = +prompt("Enter a number")
+
+// Part a
+// console.log("number", userInput)
+
+// partb
+// var round = Math.round(userInput)
+// console.log(round)
+
+// part c
+
+// var floor = Math.floor(userInput)
+// console.log(floor)
+
+// part d
+
+// var ceil = Math.ceil(userInput)
+// console.log(ceil)
+
+// Question NO. 3
+
+// var num = -49;
+
+// var num2 = Math.abs(num)
+
+// console.log(num2)
+
+
+// Question NO. 4
+
+// var num = Math.random()*10
+// console.log("random dice value is " , Math.round(num))
+
+// Question No. 5
+
+// var num = Math.random()*10
+// console.log(Math.round(num))
+
+
+// if(Math.round(num) === 1){
+//     console.log("its a tail")
+// }else if(Math.round(num) === 2){
+//     console.log("its a head")
+// }else{
+//     console.log("try again")
+// }
+
+// Question No. 6
+
+// var num = Math.random()*100
+
+// console.log(Math.round(num))
+
+// Question No. 7
+
+// var userWeight = prompt("Enter your Weight in kg");
+
+// console.log(parseInt(userWeight))
+// console.log(parseFloat(userWeight))
+
+// Question No. 8
+
+//  var secretNum = Math.random()*10.;
+// var roundOffSecNum=  Math.round(secretNum)
+//  console.log(roundOffSecNum)
+// var userInput = +prompt("enter a number b/w 1 to 10")
+
+// if(roundOffSecNum === userInput){
+// console.log("cong!")
+// }else{
+//     console.log("Try Again!")
+// }
+
+// Chapter 31 to 40
+// Question No. 1
+// var currentTime= new Date()
+// console.log(currentTime)
+
+// Question No. 2
+
+// var date = new Date();
+// var month = ["jan","feb","mar","apr","may","jun","july","aug","sep","oct","nov","dec"]
+// var monthName= month[date.getMonth()]
+// console.log(monthName)
+
+// Question No. 3
+
+// var day =  new Date();
+// var days = ["sunday","saturday","monday","tuesday","wednesday","thursday","Friday"];
+// var currentDay = days[day.getDay()].slice(0,3)
+// console.log(currentDay)
+
+// Question No. 4
+// var day =  new Date();
+// var days = ["sunday","saturday","monday","tuesday","wednesday","thursday","Friday"];
+// var currentDay = days[day.getDay()].slice(0,3)
+// console.log(currentDay)
+// if(currentDay === "sun" || currentDay === "sat"){
+//     console.log("its Funday")
+// }else{
+//     console.log("keep working")
+// }
+
+// Question No. 5
+// var date = new Date();
+// var currDate = date.getDate()
+// console.log(currDate)
+
+// if(currDate <= 15){
+//     console.log("First fifteen days of the month")
+// }else{
+//     console.log("last days of the month")
+// }
+
+// Question No.06
+// var date = new Date();
+// console.log(date)
+// var Milisec = Date.now()
+// console.log(Milisec)
+// var minutes = Date.now()/ (1000*60)
+// console.log(minutes)
+
+// Question No.07
+
+// var date = new Date()
+// var hours = date.getHours()
+// console.log(hours)
+
+// if(hours <= 12){
+// console.log("It's AM")
+// }else{
+//     console.log("It's PM")
+// }
+
+// Question No. 08
+
+// var date = new Date()
+// var lastday = new Date(date.getFullYear(), date.getMonth() + 1, 0)
+// console.log(lastday.getDate())
+
+// Question No. 09
+
+// var ramadan=  new Date("2015-06-18").getTime()
+// console.log(ramadan)
+// var currentDate= new Date().getTime()
+// console.log(currentDate)
+// var difference =  currentDate - ramadan
+// console.log(difference)
+// var pastDays= Math.floor(difference / 86400000)
+// console.log(pastDays)
+
+// Question No.10
+// var date = new Date("2015").getTime()
+// console.log(date)
+// var currentDate= new Date().getTime();
+// console.log(currentDate)
+// var difference = currentDate - date 
+// console.log(difference)
+// var seconds = difference / 1000
+// console.log(seconds)
+
+// Question No.11
+// var currTime = new Date();
+// console.log(currTime)
+// var oneHourBefore = new Date(currTime.getTime() - 3600000)
+// console.log(oneHourBefore)
+
+// Question No. 12
+
+// var currDate = new Date();
+// console.log(currDate)
+// var pastDate = new Date();
+// pastDate.setFullYear(pastDate.getFullYear() - 100)
+// console.log(pastDate)
+
+// Question No. 13
+// var userAge = prompt("Enter your Age");
+// var currentYear = new Date().getFullYear();
+// var difference = currentYear - userAge
+// console.log(difference)
+
+// Question No. 14
+
+// var customerName= "ABC Company";
+// var months = ["jan", "feb", "mar", "apr", "may", "june", "july","aug","sep","oct","nov","dec"]
+// var month = months[new Date().getMonth()];
+// console.log(month)
+// var numberOfUnits = 420;
+// var chargesPerUnit = 20;
+//  var latePaymentSurcharge =  350;
+//  var paymentLastDate = new Date().getDate();
+// var netPaymentWithInDueDate = numberOfUnits * chargesPerUnit;
+//  if(paymentLastDate <= 15){
+//  console.log(month , "bill is ", netPaymentWithInDueDate, "Rupees")
+//  }else{
+// var grossAmountPayble = netPaymentWithInDueDate + latePaymentSurcharge
+//  console.log(grossAmountPayble)
+//  }
