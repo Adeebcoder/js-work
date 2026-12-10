@@ -336,3 +336,46 @@
 // var grossAmountPayble = netPaymentWithInDueDate + latePaymentSurcharge
 //  console.log(grossAmountPayble)
 //  }
+
+// chapter 35 To 38
+
+// Question nmbr 1
+
+// function displayDateTime() {
+//   var currentDate = new Date();
+//   console.log(currentDate);
+// }
+
+// displayDateTime();
+
+// Question No. 2
+
+// function greetUser(firstName, lastName) {
+//   var fullName = firstName + " " + lastName;
+//   console.log("Hello, " + fullName + "! Welcome.");
+// }
+
+// var fName = prompt("Enter your first name:");
+// var lName = prompt("Enter your last name:");
+
+// greetUser(fName, lName)
+// 
+// Question No. 3
+
+// function addNumbers(num1, num2) {
+//   var sum = num1 + num2;
+//   return sum;
+// }
+
+// var firstNum = Number(prompt("Enter first number:"));
+// var secondNum = Number(prompt("Enter second number:"));
+
+// var result = addNumbers(firstNum, secondNum);
+// console.log("Sum is: " + result);
+
+
+
+
+
+
+
